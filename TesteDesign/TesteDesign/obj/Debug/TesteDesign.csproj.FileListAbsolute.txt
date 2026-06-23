@@ -1,0 +1,10 @@
+C:\Users\felip\source\repos\TesteDesign\TesteDesign\bin\Debug\TesteDesign.exe.config
+C:\Users\felip\source\repos\TesteDesign\TesteDesign\bin\Debug\TesteDesign.exe
+C:\Users\felip\source\repos\TesteDesign\TesteDesign\bin\Debug\TesteDesign.pdb
+C:\Users\felip\source\repos\TesteDesign\TesteDesign\obj\Debug\TesteDesign.csproj.AssemblyReference.cache
+C:\Users\felip\source\repos\TesteDesign\TesteDesign\obj\Debug\TesteDesign.Form1.resources
+C:\Users\felip\source\repos\TesteDesign\TesteDesign\obj\Debug\TesteDesign.Properties.Resources.resources
+C:\Users\felip\source\repos\TesteDesign\TesteDesign\obj\Debug\TesteDesign.csproj.GenerateResource.cache
+C:\Users\felip\source\repos\TesteDesign\TesteDesign\obj\Debug\TesteDesign.csproj.CoreCompileInputs.cache
+C:\Users\felip\source\repos\TesteDesign\TesteDesign\obj\Debug\TesteDesign.exe
+C:\Users\felip\source\repos\TesteDesign\TesteDesign\obj\Debug\TesteDesign.pdb
