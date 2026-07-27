@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Documents\\projeto lp\\projeto-antonio\\TesteDesign\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2453B63B-ED66-40A8-86ED-256389C1BC3F}|TesteDesign\\TesteDesign.csproj|c:\\users\\user\\documents\\projeto lp\\projeto-antonio\\testedesign\\testedesign\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2453B63B-ED66-40A8-86ED-256389C1BC3F}|TesteDesign\\TesteDesign.csproj|solutionrelative:testedesign\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2453B63B-ED66-40A8-86ED-256389C1BC3F}|TesteDesign\\TesteDesign.csproj|c:\\users\\user\\documents\\projeto lp\\projeto-antonio\\testedesign\\testedesign\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2453B63B-ED66-40A8-86ED-256389C1BC3F}|TesteDesign\\TesteDesign.csproj|solutionrelative:testedesign\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\projeto lp\\projeto-antonio\\TesteDesign\\TesteDesign\\Form1.cs",
+              "RelativeDocumentMoniker": "TesteDesign\\Form1.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\projeto lp\\projeto-antonio\\TesteDesign\\TesteDesign\\Form1.cs",
+              "RelativeToolTip": "TesteDesign\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T19:34:15.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\projeto lp\\projeto-antonio\\TesteDesign\\TesteDesign\\Form1.cs",
+              "RelativeDocumentMoniker": "TesteDesign\\Form1.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\projeto lp\\projeto-antonio\\TesteDesign\\TesteDesign\\Form1.cs [Design]",
+              "RelativeToolTip": "TesteDesign\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T19:18:19.953Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
