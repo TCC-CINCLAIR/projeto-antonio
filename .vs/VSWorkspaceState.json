@@ -1,6 +1,9 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\TesteDesign",
+    "\\TesteDesign\\TesteDesign"
   ],
+  "SelectedNode": "\\TesteDesign\\TesteDesign\\Program.cs",
   "PreviewInSolutionExplorer": false
 }
